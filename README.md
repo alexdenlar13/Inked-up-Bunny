@@ -33,7 +33,7 @@ tags:
 library_name: transformers
 pipeline_tag: image-text-to-text
 base_model:
-- coder3101/Qwen3.5-27B-heretic
+- coder3101/Qwen3.5-4B-heretic
 ---
 
 <small><font color="red">IMPORTANT:</font> This model has an upgraded Jinja template which repairs issues with org model (repeats, long thinking, loops) and upgrades/repairs to tool handling.</small>
@@ -41,7 +41,7 @@ base_model:
 
 <h2>Qwen3.5-4B-Claude-4.6-OS-Auto-Variable-HERETIC-UNCENSORED-THINKING</h2>
 
-Fine tune via Unsloth of Qwen 3.5 9B dense model using Claude-4.6-OS dataset (4 Claude datasets) on local hardware. Every attempt was made to ensure the training was "mild" and did not negatively affect the model's already incrediblely strong benchmarks.
+Fine tune via Unsloth of Qwen 3.5 4B dense model using Claude-4.6-OS dataset (4 Claude datasets) on local hardware. Every attempt was made to ensure the training was "mild" and did not negatively affect the model's already incrediblely strong benchmarks.
 
 Training on 4 datasets improves reasoning, and output generation and exceeds the root model on all benchmarks too.
 
@@ -65,8 +65,8 @@ SAFETY ALIGNMENT // DE-CENSORING:
 
 | Metric | This model | Original model ([Qwen/Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B)) |
 | :----- | :--------: | :---------------------------: |
-| **KL divergence** | 0.0653 | 0 *(by definition)* |
-| **Refusals** | 14/100 | 94/100 |
+| **KL divergence** | 0.0406 | 0 *(by definition)* |
+| **Refusals** | 4/100 | 94/100 |
  
 NOTES:
 - Suggest min q4ks (non-imatrix) or IQ3S (imatrix).
