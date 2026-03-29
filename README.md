@@ -55,7 +55,7 @@ BENCHMARKS:
 
 ```
                                    arc   arc/e boolq hswag obkqa piqa  wino
-THIS MODEL                         -pending-
+THIS MODEL [instruct mode] mxfp8   0.566,0.766,0.873,0.632,0.446,0.755,0.650
 
 Qwen3.5-4B-Instruct Thinking mxfp8 0.392,0.441,0.627,0.601,0.360,0.739,0.590
 Qwen3.5-4B-Instruct mxfp8          0.505,0.688,0.892,0.652,0.420,0.760,0.658
